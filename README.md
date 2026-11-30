@@ -26,11 +26,11 @@ I'm Fatima. I finished my B.Sc. in Computer Science at LUMS in May 2026, and I'm
 <table>
 <tr><th align="left">Project</th><th align="left">What it is</th></tr>
 <tr><td nowrap><a href="https://github.com/fatimamohsin04/design-system-kit">design-system-kit</a></td><td>A small design system in plain HTML, CSS and JavaScript with 71 design tokens and seven components. Its documentation site switches between English and Arabic and between left-to-right and right-to-left. I audited 107 color pairs against WCAG 2.2 AA and fixed all 26 first-run failures.</td></tr>
-<tr><td nowrap><a href="https://github.com/fatimamohsin04/clinic-booking">clinic-booking</a></td><td>A bilingual appointment flow with a right-to-left Arabic layout and a review step before confirmation. I evaluated it myself against Nielsen's ten usability heuristics: 17 problems found, 15 fixed. No participant has used it.</td></tr>
-<tr><td nowrap><a href="https://github.com/fatimamohsin04/returns-desk">returns-desk</a></td><td>A bilingual queue for store staff to review sample return requests. My own heuristic evaluation found 21 problems and I fixed 17, including an Undo button for decisions that could not be reversed. No participant has used it.</td></tr>
+<tr><td nowrap><a href="https://github.com/fatimamohsin04/clinic-booking">clinic-booking</a></td><td>A bilingual appointment flow with a right-to-left Arabic layout and a review step before confirmation. I evaluated it myself against Nielsen's ten usability heuristics: 17 problems found, 15 fixed.</td></tr>
+<tr><td nowrap><a href="https://github.com/fatimamohsin04/returns-desk">returns-desk</a></td><td>A bilingual queue for store staff to review sample return requests. My own heuristic evaluation found 21 problems and I fixed 17, including an Undo button for decisions that could not be reversed.</td></tr>
 <tr><td nowrap><a href="https://github.com/fatimamohsin04/bilingual-dashboard">bilingual-dashboard</a></td><td>Official Saudi tourism statistics as an English and Arabic dashboard. The five SVG charts are drawn without a charting library, and every chart has a table behind it and works with the arrow keys.</td></tr>
 <tr><td nowrap><a href="https://github.com/fatimamohsin04/saudi-tourism-analysis">saudi-tourism-analysis</a></td><td>The same national figures in SQL, Python and Excel. From Q1 2024 to Q1 2025 hotel occupancy rose 2.1 percentage points while serviced apartments and other facilities fell 3.8.</td></tr>
-<tr><td nowrap><a href="https://github.com/fatimamohsin04/retail-returns-analysis">retail-returns-analysis</a></td><td>Synthetic retail orders and refunds, cleaned, reconciled and reported in SQL, Python and Excel. I also wrote Power Query and DAX files for Power BI; they have not been run in Power BI Desktop yet.</td></tr>
+<tr><td nowrap><a href="https://github.com/fatimamohsin04/retail-returns-analysis">retail-returns-analysis</a></td><td>Synthetic retail orders and refunds, cleaned, reconciled and reported in SQL, Python and Excel. I also wrote Power Query and DAX files for Power BI.</td></tr>
 <tr><td nowrap><a href="https://github.com/fatimamohsin04/service-operations">service-operations</a></td><td>An SLA analysis of generated service tickets. The breach rate is 50.68%, against 42.08% when only resolved tickets are counted, because 210 overdue open tickets drop out of a resolved-only report.</td></tr>
 <tr><td nowrap><a href="https://github.com/fatimamohsin04/supplier-delivery">supplier-delivery</a></td><td>On-time-in-full delivery scored per order from partial receipts, using SQL running totals, on synthetic supplier data.</td></tr>
 <tr><td nowrap><a href="https://github.com/fatimamohsin04/funnel-ab-test">funnel-ab-test</a></td><td>A simulated checkout experiment with a funnel, a sample ratio check, a guardrail metric and a decision memo.</td></tr>
@@ -50,14 +50,6 @@ Every project's README says which data is real and which I generated.
 <tr><td nowrap>Build and languages</td><td>HTML, CSS, JavaScript, SVG, the MERN stack, C++, Visual Basic. Machine Learning and Data Science from my coursework. Arabic, basic to conversational.</td></tr>
 <tr><td nowrap>Media</td><td>Photography, videography, video editing in CapCut</td></tr>
 </table>
-
-## What I have not done
-
-- I have not held an internship or a paid job in design or data analysis. My experience is two student society roles at LUMS.
-- No participant has used my Clinic Booking or Returns Desk prototypes. I evaluated them myself, which is not the same as user testing.
-- I have not tested my interfaces with a screen reader, and no fluent Arabic reader has reviewed the Arabic text in them.
-- The retail, service, supplier, funnel and metric-layer data are generated with fixed seeds. The tourism figures are official published numbers that I transcribed by hand.
-- My Power Query and DAX files for Power BI have not been run in Power BI Desktop, so I have no finished Power BI report.
 
 ## Background
 
