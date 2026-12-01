@@ -8,7 +8,7 @@
   &nbsp;·&nbsp;
   <a href="https://muhammad-musa-ml.github.io/faati-portfolio/resume.html">Résumé page</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/fatima-mohsin-khan-9b1167272/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/fmk4/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:famkhan4@gmail.com">famkhan4@gmail.com</a>
 </p>
@@ -59,4 +59,4 @@ Every project's README says which data is real and which I generated.
 
 ## Contact
 
-[Portfolio site](https://muhammad-musa-ml.github.io/faati-portfolio/) · [LinkedIn](https://www.linkedin.com/in/fatima-mohsin-khan-9b1167272/) · [famkhan4@gmail.com](mailto:famkhan4@gmail.com)
+[Portfolio site](https://muhammad-musa-ml.github.io/faati-portfolio/) · [LinkedIn](https://www.linkedin.com/in/fmk4/) · [famkhan4@gmail.com](mailto:famkhan4@gmail.com)
